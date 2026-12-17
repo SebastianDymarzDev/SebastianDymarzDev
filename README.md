@@ -1,6 +1,6 @@
-# Hi, I'm Sebastian 👋
-
-### Full-Stack Developer in training with a focus on backend development
+<p align="center">
+  <img src="./profile-header.png" width="100%" alt="Sebastian Dymarz — Full-Stack Developer in training, backend focus">
+</p>
 
 I'm currently completing my full-stack developer training at Developer Akademie and expanding my backend skills through further education.
 
@@ -39,3 +39,7 @@ DevSecOps · Agentic Engineering
 
 - [Portfolio](https://github.com/SebastianDymarzDev/Portfolio) — My personal portfolio project
 - [poll_app](https://github.com/SebastianDymarzDev/poll_app) — A poll application project
+
+<p align="center">
+  <img src="./profile-footer.png" width="100%" alt="">
+</p>
