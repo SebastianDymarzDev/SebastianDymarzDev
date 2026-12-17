@@ -20,16 +20,16 @@ I enjoy solving problems in a structured way, learning from each challenge, and 
 
 ### Learned foundations
 
-![REST APIs](https://img.shields.io/badge/REST%20APIs-Learned-2563EB?style=flat-square)
-![Git](https://img.shields.io/badge/Git-Learned-F05032?style=flat-square&logo=git&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-Learned-6B7280?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-6C63FF?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-2E8B57?style=flat-square)
 
 ### Currently learning · Backend
 
-![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-Learning-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Learning-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Learning-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ### Planned learning
 
