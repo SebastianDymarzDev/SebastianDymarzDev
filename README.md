@@ -18,9 +18,13 @@ I enjoy solving problems in a structured way, learning from each challenge, and 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-### Currently learning
+### Learned foundations
 
-Backend development
+`REST APIs` · `Git` · `Scrum`
+
+### Currently learning · Backend
+
+`Python` · `Django` · `PostgreSQL` · `Docker`
 
 ### Planned learning
 
